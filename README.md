@@ -2,7 +2,7 @@
 
 In this repo the fixed rule is called the **Kronecker codec**, and the model that uses it is called **NibbleNet**. Every token is turned into a fixed vector built from its UTF-8 bytes and their positions, and one trainable linear layer projects that vector to the model's width. The tokenizer and the rest of the transformer stay exactly as they are.
 
-The whole study is written up as an IEEE-style report: [`paper/Nexus_IEEE.pdf`](paper/Nexus_IEEE.pdf).
+The whole study is written up as an IEEE-style report: [`paper/Nexus_Paper.pdf`](paper/Nexus_Paper.pdf).
 
 ---
 
@@ -53,7 +53,7 @@ nexus/
 │   ├── claim12output.txt         # Colab console output for Claims 1 and 2
 │   └── tmux_full_log.txt         # full EC2 console log of the final run
 └── paper/
-    └── Nexus_IEEE.pdf
+    └── Nexus_Paper.pdf
 ```
 
 Run every script from the repo root, so `from nexus.codec import ...` resolves.

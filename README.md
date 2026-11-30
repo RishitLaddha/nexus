@@ -4,6 +4,8 @@ In this repo the fixed rule is called the **Kronecker codec**, and the model tha
 
 The whole study is written up as an IEEE-style report: [`paper/Nexus_Paper.pdf`](paper/Nexus_Paper.pdf).
 
+Demo video: [Watch on Google Drive](https://drive.google.com/file/d/1JjX5lAm3o8AmgJ_SzryfAYNE4G_pNl_x/view?usp=sharing)
+
 ---
 
 ## Results at a glance

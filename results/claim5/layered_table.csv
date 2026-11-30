@@ -1,0 +1,9 @@
+arm,layer,loose@10,root@10,strict@10
+bpe,Eraw,0.98,0.03,0.03
+bpe,L0,0.97,0.04,0.04
+bpe,L1,0.96,0.05,0.05
+bpe,delta(L1-Eraw),-0.02,0.02,0.02
+nibble,Eraw,0.97,0.11,0.11
+nibble,L0,0.97,0.11,0.11
+nibble,L1,0.97,0.1,0.11
+nibble,delta(L1-Eraw),0.0,-0.01,0.0

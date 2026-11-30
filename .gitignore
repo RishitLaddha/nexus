@@ -1,7 +1,19 @@
-__pycache__/
-*.pyc
+# secrets
+*.pem
+*.key
+.env
+
+# data and checkpoints (too big for git)
 data/
-runs/
 *.bin
 *.pt
-*.zip
+
+# local-only material
+screenshots/
+REPORT_DATA_DUMP.md
+
+# python / OS noise
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

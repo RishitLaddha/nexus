@@ -1,0 +1,9 @@
+category,top1_bpe,top1_nibble,kl_bpe,kl_nibble
+animals,0.2,0.6,1.03,0.77
+body,0.4,0.4,0.87,0.53
+colors,0.4,0.4,1.71,1.01
+counting,0.0,0.4,1.23,1.22
+geography,0.8,0.8,0.21,0.05
+idiom,0.4,0.4,1.39,0.96
+syntax,0.8,0.6,0.28,0.21
+time,0.8,0.6,1.0,0.97

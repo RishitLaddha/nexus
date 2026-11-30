@@ -1,0 +1,264 @@
+ubuntu@<EC2-HOST>:~/nexus$ source /opt/pytorch/bin/activate
+(pytorch) ubuntu@<EC2-HOST>:~/nexus$ ls
+'MinorProject_Research_Claim1&2.ipynb'   claim2_codec_properties.py   claim5_layered_probe.py     prepare_data.py
+ README.md                               claim3_analyze.py            findings_claim1_claim2.md   requirements.txt
+ claim12output.txt                       claim3_train.py              nexus                       results_claim12
+ claim1_cross_model_probe.py             claim4_robustness.py        'nexus embedding.pdf'
+(pytorch) ubuntu@<EC2-HOST>:~/nexus$ python claim1_cross_model_probe.py && python claim2_codec_properties.py && python pr
+epare_data.py && python claim3_train.py --arm bpe --seed 1337 && python claim3_train.py --arm nibble --seed 1337 && python cla
+im3_analyze.py && python claim4_robustness.py --seed 1337 && python claim5_layered_probe.py --seed 1337
+/opt/pytorch/lib/python3.13/site-packages/torch/cuda/__init__.py:64: FutureWarning: The pynvml package is deprecated. Please i
+nstall nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that
+ installed pynvml for you.
+  import pynvml  # type: ignore[import]
+
+=== gpt2 ===
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster
+ downloads.
+config.json: 100%|██████████████████████████████████████████████████████████████████████████| 665/665 [00:00<00:00, 4.28MB/s]
+tokenizer_config.json: 100%|███████████████████████████████████████████████████████████████| 26.0/26.0 [00:00<00:00, 203kB/s]
+vocab.json: 100%|███████████████████████████████████████████████████████████████████████| 1.04M/1.04M [00:00<00:00, 42.8MB/s]
+merges.txt: 100%|█████████████████████████████████████████████████████████████████████████| 456k/456k [00:00<00:00, 23.6MB/s]
+tokenizer.json: 100%|███████████████████████████████████████████████████████████████████| 1.36M/1.36M [00:00<00:00, 24.9MB/s]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+model.safetensors: downloading bytes: ███████████████████████████████████████████████████████████████████|  474MB, 42.0MB/s
+model.safetensors: reconstructing file: 100%|███████████████████████████████████████████████████|  548MB /  548MB, 49.5MB/s
+Loading weights: 100%|███████████████████████████████████████████████████████████████████| 148/148 [00:00<00:00, 3614.83it/s]
+generation_config.json: 100%|███████████████████████████████████████████████████████████████| 124/124 [00:00<00:00, 1.02MB/s]
+vocab 50257, d_model 768
+
+=== HuggingFaceTB/SmolLM2-135M ===
+config.json: 100%|██████████████████████████████████████████████████████████████████████████| 704/704 [00:00<00:00, 5.76MB/s]
+tokenizer_config.json: 100%|████████████████████████████████████████████████████████████| 3.66k/3.66k [00:00<00:00, 19.7MB/s]
+vocab.json: 100%|██████████████████████████████████████████████████████████████████████████| 801k/801k [00:00<00:00, 129MB/s]
+merges.txt: 100%|██████████████████████████████████████████████████████████████████████████| 466k/466k [00:00<00:00, 122MB/s]
+special_tokens_map.json: 100%|██████████████████████████████████████████████████████████████| 831/831 [00:00<00:00, 7.64MB/s]
+tokenizer.json: 100%|████████████████████████████████████████████████████████████████████| 2.10M/2.10M [00:00<00:00, 172MB/s]
+model.safetensors: downloading bytes: ███████████████████████████████████████████████████████████████████|  233MB, 20.7MB/s
+model.safetensors: reconstructing file: 100%|███████████████████████████████████████████████████|  269MB /  269MB, 24.3MB/s
+Loading weights: 100%|███████████████████████████████████████████████████████████████████| 272/272 [00:00<00:00, 2823.59it/s]
+generation_config.json: 100%|████████████████████████████████████████████████████████████████| 111/111 [00:00<00:00, 776kB/s]
+vocab 49152, d_model 576
+
+=== EleutherAI/pythia-160m ===
+config.json: 100%|██████████████████████████████████████████████████████████████████████████| 569/569 [00:00<00:00, 4.03MB/s]
+tokenizer_config.json: 100%|████████████████████████████████████████████████████████████████| 396/396 [00:00<00:00, 3.08MB/s]
+tokenizer.json: 100%|████████████████████████████████████████████████████████████████████| 2.11M/2.11M [00:00<00:00, 176MB/s]
+special_tokens_map.json: 100%|█████████████████████████████████████████████████████████████| 99.0/99.0 [00:00<00:00, 871kB/s]
+model.safetensors: downloading bytes: ███████████████████████████████████████████████████████████████████|  325MB, 28.4MB/s
+model.safetensors: reconstructing file: 100%|███████████████████████████████████████████████████|  375MB /  375MB, 33.5MB/s
+Loading weights: 100%|███████████████████████████████████████████████████████████████████| 148/148 [00:00<00:00, 1401.30it/s]
+vocab 50277, d_model 768
+
+=== Qwen/Qwen2.5-0.5B ===
+config.json: 100%|██████████████████████████████████████████████████████████████████████████| 681/681 [00:00<00:00, 6.40MB/s]
+tokenizer_config.json: 100%|████████████████████████████████████████████████████████████| 7.23k/7.23k [00:00<00:00, 4.63MB/s]
+vocab.json: 100%|████████████████████████████████████████████████████████████████████████| 2.78M/2.78M [00:00<00:00, 138MB/s]
+merges.txt: 100%|████████████████████████████████████████████████████████████████████████| 1.67M/1.67M [00:00<00:00, 131MB/s]
+tokenizer.json: 100%|████████████████████████████████████████████████████████████████████| 7.03M/7.03M [00:00<00:00, 190MB/s]
+model.safetensors: downloading bytes: ███████████████████████████████████████████████████████████████████|  855MB, 67.0MB/s
+model.safetensors: reconstructing file: 100%|███████████████████████████████████████████████████|  988MB /  988MB, 80.4MB/s
+Loading weights: 100%|████████████████████████████████████████████████████████████████████| 290/290 [00:00<00:00, 970.71it/s]
+generation_config.json: 100%|████████████████████████████████████████████████████████████████| 138/138 [00:00<00:00, 781kB/s]
+vocab 151665, d_model 896
+
+loose morph@5 (trained / random / nibble):
+  gpt2                                0.74 / 1.00 / 0.94
+  HuggingFaceTB/SmolLM2-135M          0.67 / 1.00 / 0.93
+  EleutherAI/pythia-160m              0.73 / 1.00 / 0.93
+  Qwen/Qwen2.5-0.5B                   0.52 / 1.00 / 0.90
+
+Done. Artifacts in results/claim1/
+/opt/pytorch/lib/python3.13/site-packages/torch/cuda/__init__.py:64: FutureWarning: The pynvml package is deprecated. Please i
+nstall nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that
+ installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster
+ downloads.
+[1] unit norm over 50257 GPT-2 tokens: min=1.000000 max=1.000000  PASS=True
+[2] mistake  /mistkae   cos=0.714 predicted=0.7142857142857143
+[2] receive  /recieve   cos=0.714 predicted=0.7142857142857143
+[2] separate /seperate  cos=0.875 predicted=0.875
+[2] realize  /realise   cos=0.857 predicted=0.8571428571428571
+[2] color    /colour    cos=0.730 predicted=-
+[2] compute  /commute   cos=0.857 predicted=0.8571428571428571
+[2] nation   /notion    cos=0.833 predicted=0.8333333333333334
+[2] closed-form matches measured on all same-length pairs: True
+[3] cos(run, RUN) = 0.0 (byte-level locality)
+[4/6] run              -> ['runs', 'ru', 'runner', 'rub', 'rug', 'rum']
+[4/6] compute          -> ['computer', 'Computer', 'comp', 'compl', 'com', 'component']
+[4/6] nation           -> ['national', 'Nation', 'vation', 'lation', 'cation', 'uation']
+[4/6] magnet           -> ['mag', 'market', 'Magn', 'mage', 'markets', 'mann']
+[4/6] computer         -> ['Computer', 'comp', 'compl', 'consumer', 'com', 'component']
+[4/6] running          -> ['Running', 'funding', 'ounding', 'ouncing', 'ranking', 'ranging']
+[4/6] station          -> ['Station', 'utation', 'otation', 'itation', 'utations', 'itations']
+[4/6] magnetic         -> ['mag', 'Ġkinetic', 'ĠGenetic', 'Ġgenetic', 'market', 'ĠGenetics']
+[4/6] kubernetes       -> ['Internet', 'internet', 'Ġuber', 'Ġusername', 'Tube', 'tube']
+[4/6] tensorflow       -> ['Sensor', 'ten', 'ressor', 'Senior', 'terson', 'terior']
+[4/6] asynchronously   -> ['Ġsynchron', 'Ġsynchronized', 'Ġsynchronization', 'Async', 'asy', 'Ġsync']
+[4/6] deserialization  -> ['Ġspecialization', 'Ġinitialization', 'restrial', 'Ġmultiplication', 'description', 'des']
+[4/6] shoggoth         -> ['thought', 'show', 'shop', 'shot', 'sh', 'Ġforgot']
+[4/6] nibbletron       -> ['Ġinflation', 'Ġisolation', 'Ġabolition', 'ni', 'Ġdepletion', 'ĠTablet']
+[4/6] tiramisu         -> ['thritis', 'tera', 'ti', 'piration', 'ĠIraqis', 'ĠTravis']
+[5] gpt2                                dp16 99.86%  dp32 99.97%  dp64 99.99%
+[5] HuggingFaceTB/SmolLM2-135M          dp16 99.68%  dp32 99.9%  dp64 99.99%
+[5] EleutherAI/pythia-160m              dp16 99.46%  dp32 99.74%  dp64 99.92%
+[5] Qwen/Qwen2.5-0.5B                   dp16 98.73%  dp32 99.84%  dp64 99.92%
+[7] Jaccard(run) = 0.44
+[7] Jaccard(compute) = 0.43
+[7] Jaccard(nation) = 0.71
+[7] Jaccard(magnet) = 0.59
+[7] Jaccard(computer) = 0.37
+[7] Jaccard(running) = 0.56
+[7] Jaccard(station) = 0.58
+[7] Jaccard(magnetic) = 0.29
+
+Done. Artifacts in results/claim2/
+/opt/pytorch/lib/python3.13/site-packages/torch/cuda/__init__.py:64: FutureWarning: The pynvml package is deprecated. Please i
+nstall nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that
+ installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster
+ downloads.
+README.md: 100%|████████████████████████████████████████████████████████████████████████| 26.4k/26.4k [00:00<00:00, 80.9MB/s]
+Resolving data files: 100%|███████████████████████████████████████████████████████████| 2410/2410 [00:00<00:00, 28286.99it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1055 > 1024)
+. Running this sequence through the model will result in indexing errors
+ tokens: 62.0M / 62.0M
+wrote data/train.bin (60M) and val.bin (2M)
+/opt/pytorch/lib/python3.13/site-packages/torch/cuda/__init__.py:64: FutureWarning: The pynvml package is deprecated. Please i
+nstall nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that
+ installed pynvml for you.
+  import pynvml  # type: ignore[import]
+device: cuda
+{
+  "arm": "bpe-tied",
+  "input_side_trainable": 19298688,
+  "lm_head": "tied (same block)",
+  "total_trainable": 30023808
+}
+[bpe_s1337] step     0  val_loss 10.8423  emb_scale 0.0200  5147 ms/step  0.1 min
+[bpe_s1337] step   100  val_loss 6.8889  emb_scale 0.0236  155 ms/step  0.4 min
+[bpe_s1337] step   200  val_loss 6.4203  emb_scale 0.0294  156 ms/step  0.6 min
+[bpe_s1337] step   300  val_loss 6.1887  emb_scale 0.0352  155 ms/step  0.9 min
+[bpe_s1337] step   400  val_loss 5.9800  emb_scale 0.0402  155 ms/step  1.2 min
+[bpe_s1337] step   500  val_loss 5.8223  emb_scale 0.0443  155 ms/step  1.4 min
+[bpe_s1337] step   600  val_loss 5.6842  emb_scale 0.0478  155 ms/step  1.7 min
+[bpe_s1337] step   700  val_loss 5.5838  emb_scale 0.0508  155 ms/step  2.0 min
+[bpe_s1337] step   800  val_loss 5.5001  emb_scale 0.0533  155 ms/step  2.3 min
+[bpe_s1337] step   900  val_loss 5.4222  emb_scale 0.0555  155 ms/step  2.5 min
+[bpe_s1337] step  1000  val_loss 5.3566  emb_scale 0.0574  155 ms/step  2.8 min
+[bpe_s1337] step  1100  val_loss 5.2966  emb_scale 0.0590  156 ms/step  3.1 min
+[bpe_s1337] step  1200  val_loss 5.2427  emb_scale 0.0604  155 ms/step  3.3 min
+[bpe_s1337] step  1300  val_loss 5.1979  emb_scale 0.0617  155 ms/step  3.6 min
+[bpe_s1337] step  1400  val_loss 5.1572  emb_scale 0.0627  156 ms/step  3.9 min
+[bpe_s1337] step  1500  val_loss 5.1148  emb_scale 0.0636  155 ms/step  4.1 min
+[bpe_s1337] step  1600  val_loss 5.0784  emb_scale 0.0644  155 ms/step  4.4 min
+[bpe_s1337] step  1700  val_loss 5.0439  emb_scale 0.0649  155 ms/step  4.7 min
+[bpe_s1337] step  1800  val_loss 5.0118  emb_scale 0.0655  155 ms/step  4.9 min
+[bpe_s1337] step  1900  val_loss 4.9807  emb_scale 0.0659  155 ms/step  5.2 min
+[bpe_s1337] step  2000  val_loss 4.9568  emb_scale 0.0662  155 ms/step  5.5 min
+[bpe_s1337] step  2100  val_loss 4.9332  emb_scale 0.0665  155 ms/step  5.7 min
+[bpe_s1337] step  2200  val_loss 4.9130  emb_scale 0.0666  155 ms/step  6.0 min
+[bpe_s1337] step  2300  val_loss 4.8928  emb_scale 0.0668  156 ms/step  6.3 min
+[bpe_s1337] step  2400  val_loss 4.8772  emb_scale 0.0670  156 ms/step  6.5 min
+[bpe_s1337] step  2500  val_loss 4.8655  emb_scale 0.0671  155 ms/step  6.8 min
+[bpe_s1337] step  2600  val_loss 4.8487  emb_scale 0.0672  156 ms/step  7.1 min
+[bpe_s1337] step  2700  val_loss 4.8387  emb_scale 0.0673  155 ms/step  7.4 min
+[bpe_s1337] step  2800  val_loss 4.8288  emb_scale 0.0674  155 ms/step  7.6 min
+[bpe_s1337] step  2900  val_loss 4.8214  emb_scale 0.0674  156 ms/step  7.9 min
+[bpe_s1337] step  2999  val_loss 4.8176  emb_scale 0.0675  155 ms/step  8.2 min
+saved runs/bpe_s1337/ckpt.pt and log.json  (total 8.2 min)
+/opt/pytorch/lib/python3.13/site-packages/torch/cuda/__init__.py:64: FutureWarning: The pynvml package is deprecated. Please i
+nstall nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that
+ installed pynvml for you.
+  import pynvml  # type: ignore[import]
+device: cuda
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster
+ downloads.
+{
+  "arm": "nibble",
+  "input_side_trainable": 1572864,
+  "codec_buffer_bytes": 904626,
+  "lm_head": 19298688,
+  "total_trainable": 31596672
+}
+[nibble_s1337] step     0  val_loss 10.9000  emb_scale 1.0007  1003 ms/step  0.0 min
+[nibble_s1337] step   100  val_loss 6.9707  emb_scale 1.0138  160 ms/step  0.3 min
+[nibble_s1337] step   200  val_loss 6.4841  emb_scale 1.0306  160 ms/step  0.6 min
+[nibble_s1337] step   300  val_loss 6.2794  emb_scale 1.0415  160 ms/step  0.9 min
+[nibble_s1337] step   400  val_loss 6.1210  emb_scale 1.0486  160 ms/step  1.1 min
+[nibble_s1337] step   500  val_loss 5.9803  emb_scale 1.0518  161 ms/step  1.4 min
+[nibble_s1337] step   600  val_loss 5.8467  emb_scale 1.0535  161 ms/step  1.7 min
+[nibble_s1337] step   700  val_loss 5.7474  emb_scale 1.0540  161 ms/step  2.0 min
+[nibble_s1337] step   800  val_loss 5.6681  emb_scale 1.0535  161 ms/step  2.3 min
+[nibble_s1337] step   900  val_loss 5.5893  emb_scale 1.0527  160 ms/step  2.5 min
+[nibble_s1337] step  1000  val_loss 5.5265  emb_scale 1.0514  160 ms/step  2.8 min
+[nibble_s1337] step  1100  val_loss 5.4748  emb_scale 1.0493  161 ms/step  3.1 min
+[nibble_s1337] step  1200  val_loss 5.4261  emb_scale 1.0470  161 ms/step  3.4 min
+[nibble_s1337] step  1300  val_loss 5.3743  emb_scale 1.0447  161 ms/step  3.6 min
+[nibble_s1337] step  1400  val_loss 5.3415  emb_scale 1.0420  160 ms/step  3.9 min
+[nibble_s1337] step  1500  val_loss 5.2986  emb_scale 1.0393  161 ms/step  4.2 min
+[nibble_s1337] step  1600  val_loss 5.2653  emb_scale 1.0366  160 ms/step  4.5 min
+[nibble_s1337] step  1700  val_loss 5.2337  emb_scale 1.0336  160 ms/step  4.8 min
+[nibble_s1337] step  1800  val_loss 5.2016  emb_scale 1.0307  161 ms/step  5.0 min
+[nibble_s1337] step  1900  val_loss 5.1789  emb_scale 1.0279  160 ms/step  5.3 min
+[nibble_s1337] step  2000  val_loss 5.1569  emb_scale 1.0250  161 ms/step  5.6 min
+[nibble_s1337] step  2100  val_loss 5.1336  emb_scale 1.0227  160 ms/step  5.9 min
+[nibble_s1337] step  2200  val_loss 5.1161  emb_scale 1.0203  160 ms/step  6.2 min
+[nibble_s1337] step  2300  val_loss 5.0980  emb_scale 1.0182  161 ms/step  6.4 min
+[nibble_s1337] step  2400  val_loss 5.0816  emb_scale 1.0161  161 ms/step  6.7 min
+[nibble_s1337] step  2500  val_loss 5.0678  emb_scale 1.0145  161 ms/step  7.0 min
+[nibble_s1337] step  2600  val_loss 5.0564  emb_scale 1.0128  161 ms/step  7.3 min
+[nibble_s1337] step  2700  val_loss 5.0463  emb_scale 1.0115  161 ms/step  7.5 min
+[nibble_s1337] step  2800  val_loss 5.0375  emb_scale 1.0103  161 ms/step  7.8 min
+[nibble_s1337] step  2900  val_loss 5.0301  emb_scale 1.0092  161 ms/step  8.1 min
+[nibble_s1337] step  2999  val_loss 5.0263  emb_scale 1.0081  161 ms/step  8.4 min
+saved runs/nibble_s1337/ckpt.pt and log.json  (total 8.4 min)
+paired seeds: [1337]
+step   200  nibble 6.4841  bpe 6.4203  gap -0.0637
+step   500  nibble 5.9803  bpe 5.8223  gap -0.1580
+step  1000  nibble 5.5265  bpe 5.3566  gap -0.1698
+step  1500  nibble 5.2986  bpe 5.1148  gap -0.1838
+step  2000  nibble 5.1569  bpe 4.9568  gap -0.2001
+step  2500  nibble 5.0678  bpe 4.8655  gap -0.2022
+step  2999  nibble 5.0263  bpe 4.8176  gap -0.2087
+
+final: nibble 5.0263  bpe 4.8176  gap -0.2087 (-4.33%)  favorable 0/31
+NibbleNet did not reach BPE's final loss 4.8176 within the schedule (report honestly).
+mechanism: bpe emb std 0.0200 -> 0.0675   nibble proj scale 1.0007 -> 1.0081
+
+Done. Artifacts in results/claim3/
+/opt/pytorch/lib/python3.13/site-packages/torch/cuda/__init__.py:64: FutureWarning: The pynvml package is deprecated. Please i
+nstall nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that
+ installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster
+ downloads.
+animals    top1 bpe 0.20 nibble 0.60  KL bpe 1.03 nibble 0.77
+body       top1 bpe 0.40 nibble 0.40  KL bpe 0.87 nibble 0.53
+colors     top1 bpe 0.40 nibble 0.40  KL bpe 1.71 nibble 1.01
+counting   top1 bpe 0.00 nibble 0.40  KL bpe 1.23 nibble 1.22
+geography  top1 bpe 0.80 nibble 0.80  KL bpe 0.21 nibble 0.05
+idiom      top1 bpe 0.40 nibble 0.40  KL bpe 1.39 nibble 0.96
+syntax     top1 bpe 0.80 nibble 0.60  KL bpe 0.28 nibble 0.21
+time       top1 bpe 0.80 nibble 0.60  KL bpe 1.00 nibble 0.97
+
+AGGREGATE  top1: bpe 0.475 vs nibble 0.525 | KL: 0.965 vs 0.714 | cos: 0.727 vs 0.785
+Done. Artifacts in results/claim4/
+/opt/pytorch/lib/python3.13/site-packages/torch/cuda/__init__.py:64: FutureWarning: The pynvml package is deprecated. Please i
+nstall nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that
+ installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster
+ downloads.
+bpe   Eraw   loose 0.98  root 0.03  strict 0.03
+bpe   L0     loose 0.97  root 0.04  strict 0.04
+bpe   L1     loose 0.96  root 0.05  strict 0.05
+nibble Eraw   loose 0.97  root 0.11  strict 0.11
+nibble L0     loose 0.97  root 0.11  strict 0.11
+nibble L1     loose 0.97  root 0.10  strict 0.11
+Done. Artifacts in results/claim5/
+(pytorch) ubuntu@<EC2-HOST>:~/nexus$
+
+

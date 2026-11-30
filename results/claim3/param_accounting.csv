@@ -1,0 +1,3 @@
+framing,bpe_tied,nibble,note
+input-side trainable,19298688,1572864,92% cut
+TOTAL trainable,30023808,31596672,nibble pays an untied lm_head at this scale

@@ -1,0 +1,74 @@
+{
+  "bpe_Eraw_nation": [
+    "cos",
+    "rene",
+    "min",
+    "ler",
+    "n",
+    "Ġ5",
+    "lers",
+    "at",
+    "mn",
+    "ak"
+  ],
+  "bpe_L0_nation": [
+    "Ġparadise",
+    "toe",
+    "Ġincarceration",
+    "church",
+    "problem",
+    "eka",
+    "uten",
+    "Ġeternity",
+    "Ġtheirs",
+    "Ġhell"
+  ],
+  "bpe_L1_nation": [
+    "Ġparadise",
+    "toe",
+    "church",
+    "problem",
+    "Ġincarceration",
+    "Ġeternity",
+    "ĠMacedonia",
+    "ĠHumanity",
+    "Ġtheirs",
+    "uten"
+  ],
+  "nibble_Eraw_nation": [
+    "lation",
+    "Nation",
+    "ration",
+    "uation",
+    "national",
+    "cation",
+    "iation",
+    "vation",
+    "lations",
+    "uations"
+  ],
+  "nibble_L0_nation": [
+    "lation",
+    "Nation",
+    "cation",
+    "iation",
+    "ration",
+    "uation",
+    "vation",
+    "national",
+    "lations",
+    "iations"
+  ],
+  "nibble_L1_nation": [
+    "lation",
+    "cation",
+    "ration",
+    "vation",
+    "uation",
+    "iation",
+    "Nation",
+    "national",
+    "rition",
+    "action"
+  ]
+}

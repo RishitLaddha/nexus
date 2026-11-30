@@ -1,0 +1,842 @@
+[
+  {
+    "category": "animals",
+    "clean": "The lion is the king of the",
+    "typo": "The loin is the king of the",
+    "bpe": {
+      "match": 0,
+      "kl": 0.10992875695228577,
+      "cos": 0.9614496231079102,
+      "dlogp": 0.945164680480957,
+      "top1_clean": " world",
+      "top1_typo": " king"
+    },
+    "nibble": {
+      "match": 1,
+      "kl": 0.051860369741916656,
+      "cos": 0.977331280708313,
+      "dlogp": -0.05251264572143555,
+      "top1_clean": " king",
+      "top1_typo": " king"
+    }
+  },
+  {
+    "category": "animals",
+    "clean": "A dog wagging its",
+    "typo": "A dog waggnig its",
+    "bpe": {
+      "match": 0,
+      "kl": 0.5810611248016357,
+      "cos": 0.8761317729949951,
+      "dlogp": 1.7296571731567383,
+      "top1_clean": " eyes",
+      "top1_typo": " name"
+    },
+    "nibble": {
+      "match": 0,
+      "kl": 0.09258459508419037,
+      "cos": 0.9576964974403381,
+      "dlogp": 0.3639969825744629,
+      "top1_clean": " way",
+      "top1_typo": " name"
+    }
+  },
+  {
+    "category": "animals",
+    "clean": "Birds fly south for the",
+    "typo": "Birds fly south for teh",
+    "bpe": {
+      "match": 0,
+      "kl": 3.9600448608398438,
+      "cos": 0.10556378960609436,
+      "dlogp": 8.295297622680664,
+      "top1_clean": " next",
+      "top1_typo": "ogs"
+    },
+    "nibble": {
+      "match": 0,
+      "kl": 3.501133680343628,
+      "cos": 0.09106996655464172,
+      "dlogp": 7.936074256896973,
+      "top1_clean": " same",
+      "top1_typo": "ogs"
+    }
+  },
+  {
+    "category": "animals",
+    "clean": "The cat chased the",
+    "typo": "The cat chsed the",
+    "bpe": {
+      "match": 1,
+      "kl": 0.1736612170934677,
+      "cos": 0.9170082211494446,
+      "dlogp": 0.10755705833435059,
+      "top1_clean": " cat",
+      "top1_typo": " cat"
+    },
+    "nibble": {
+      "match": 1,
+      "kl": 0.10928373038768768,
+      "cos": 0.9450720548629761,
+      "dlogp": 0.33666086196899414,
+      "top1_clean": " cat",
+      "top1_typo": " cat"
+    }
+  },
+  {
+    "category": "animals",
+    "clean": "An elephant never",
+    "typo": "An elehpant never",
+    "bpe": {
+      "match": 0,
+      "kl": 0.32592007517814636,
+      "cos": 0.8488126397132874,
+      "dlogp": 1.6572513580322266,
+      "top1_clean": " has",
+      "top1_typo": " to"
+    },
+    "nibble": {
+      "match": 1,
+      "kl": 0.10542361438274384,
+      "cos": 0.9484567046165466,
+      "dlogp": 0.5322294235229492,
+      "top1_clean": " had",
+      "top1_typo": " had"
+    }
+  },
+  {
+    "category": "body",
+    "clean": "The heart pumps",
+    "typo": "The heart pmups",
+    "bpe": {
+      "match": 1,
+      "kl": 0.6370408535003662,
+      "cos": 0.5873613357543945,
+      "dlogp": -0.4316415786743164,
+      "top1_clean": " are",
+      "top1_typo": " are"
+    },
+    "nibble": {
+      "match": 1,
+      "kl": 0.2752624750137329,
+      "cos": 0.6862265467643738,
+      "dlogp": -0.0199049711227417,
+      "top1_clean": " are",
+      "top1_typo": " are"
+    }
+  },
+  {
+    "category": "body",
+    "clean": "We see with our",
+    "typo": "We see wtih our",
+    "bpe": {
+      "match": 0,
+      "kl": 0.5762993693351746,
+      "cos": 0.7554131746292114,
+      "dlogp": 0.6462323665618896,
+      "top1_clean": " own",
+      "top1_typo": " eyes"
+    },
+    "nibble": {
+      "match": 0,
+      "kl": 0.5662425756454468,
+      "cos": 0.7899826765060425,
+      "dlogp": 0.3198580741882324,
+      "top1_clean": " own",
+      "top1_typo": " eyes"
+    }
+  },
+  {
+    "category": "body",
+    "clean": "The brain controls the",
+    "typo": "The brian controls the",
+    "bpe": {
+      "match": 0,
+      "kl": 2.576209783554077,
+      "cos": 0.6179602146148682,
+      "dlogp": 6.686676502227783,
+      "top1_clean": " brain",
+      "top1_typo": " number"
+    },
+    "nibble": {
+      "match": 0,
+      "kl": 1.4879499673843384,
+      "cos": 0.7348370552062988,
+      "dlogp": 5.544431209564209,
+      "top1_clean": " brain",
+      "top1_typo": " area"
+    }
+  },
+  {
+    "category": "body",
+    "clean": "Lungs are used for",
+    "typo": "Lnugs are used for",
+    "bpe": {
+      "match": 1,
+      "kl": 0.09027516096830368,
+      "cos": 0.961803674697876,
+      "dlogp": 0.03662443161010742,
+      "top1_clean": " the",
+      "top1_typo": " the"
+    },
+    "nibble": {
+      "match": 1,
+      "kl": 0.026313427835702896,
+      "cos": 0.9876582622528076,
+      "dlogp": 0.01411128044128418,
+      "top1_clean": " the",
+      "top1_typo": " the"
+    }
+  },
+  {
+    "category": "body",
+    "clean": "Blood flows through the",
+    "typo": "Blood folws through the",
+    "bpe": {
+      "match": 0,
+      "kl": 0.4676949381828308,
+      "cos": 0.8472694754600525,
+      "dlogp": 1.1412413120269775,
+      "top1_clean": " water",
+      "top1_typo": " blood"
+    },
+    "nibble": {
+      "match": 0,
+      "kl": 0.2692435383796692,
+      "cos": 0.8837254047393799,
+      "dlogp": 1.1365222930908203,
+      "top1_clean": " surface",
+      "top1_typo": " �"
+    }
+  },
+  {
+    "category": "colors",
+    "clean": "Roses are red, violets are",
+    "typo": "Roses are red, voilets are",
+    "bpe": {
+      "match": 1,
+      "kl": 0.03442959859967232,
+      "cos": 0.9740345478057861,
+      "dlogp": 0.06828784942626953,
+      "top1_clean": " red",
+      "top1_typo": " red"
+    },
+    "nibble": {
+      "match": 0,
+      "kl": 0.069428451359272,
+      "cos": 0.9739368557929993,
+      "dlogp": 0.5276913642883301,
+      "top1_clean": " found",
+      "top1_typo": " not"
+    }
+  },
+  {
+    "category": "colors",
+    "clean": "The sky is",
+    "typo": "The sky si",
+    "bpe": {
+      "match": 0,
+      "kl": 4.754725456237793,
+      "cos": -0.02685336209833622,
+      "dlogp": 8.192596435546875,
+      "top1_clean": " a",
+      "top1_typo": "-"
+    },
+    "nibble": {
+      "match": 0,
+      "kl": 2.838264226913452,
+      "cos": 0.14225149154663086,
+      "dlogp": 3.948916435241699,
+      "top1_clean": " the",
+      "top1_typo": "-"
+    }
+  },
+  {
+    "category": "colors",
+    "clean": "Grass is usually",
+    "typo": "Grass is usaully",
+    "bpe": {
+      "match": 0,
+      "kl": 3.253040313720703,
+      "cos": 0.18860481679439545,
+      "dlogp": 3.52896785736084,
+      "top1_clean": " a",
+      "top1_typo": ","
+    },
+    "nibble": {
+      "match": 0,
+      "kl": 1.8289467096328735,
+      "cos": 0.30876386165618896,
+      "dlogp": 3.427386999130249,
+      "top1_clean": " used",
+      "top1_typo": ","
+    }
+  },
+  {
+    "category": "colors",
+    "clean": "Snow is white and coal is",
+    "typo": "Snow is whtie and coal is",
+    "bpe": {
+      "match": 1,
+      "kl": 0.2569728195667267,
+      "cos": 0.9140726327896118,
+      "dlogp": -0.08915305137634277,
+      "top1_clean": " a",
+      "top1_typo": " a"
+    },
+    "nibble": {
+      "match": 1,
+      "kl": 0.12436326593160629,
+      "cos": 0.931538462638855,
+      "dlogp": -0.16637396812438965,
+      "top1_clean": " a",
+      "top1_typo": " a"
+    }
+  },
+  {
+    "category": "colors",
+    "clean": "The color of the sun is",
+    "typo": "The colro of the sun is",
+    "bpe": {
+      "match": 0,
+      "kl": 0.2262108325958252,
+      "cos": 0.8996618986129761,
+      "dlogp": -0.3604722023010254,
+      "top1_clean": " a",
+      "top1_typo": " the"
+    },
+    "nibble": {
+      "match": 1,
+      "kl": 0.20020946860313416,
+      "cos": 0.9216418266296387,
+      "dlogp": -0.6637802124023438,
+      "top1_clean": " the",
+      "top1_typo": " the"
+    }
+  },
+  {
+    "category": "counting",
+    "clean": "One two three four",
+    "typo": "One two thre four",
+    "bpe": {
+      "match": 0,
+      "kl": 1.0315431356430054,
+      "cos": 0.7410895824432373,
+      "dlogp": 1.0145606994628906,
+      "top1_clean": "-",
+      "top1_typo": " times"
+    },
+    "nibble": {
+      "match": 1,
+      "kl": 0.333553671836853,
+      "cos": 0.8963325023651123,
+      "dlogp": -0.2765514850616455,
+      "top1_clean": "-",
+      "top1_typo": "-"
+    }
+  },
+  {
+    "category": "counting",
+    "clean": "A week has seven",
+    "typo": "A week has sevn",
+    "bpe": {
+      "match": 0,
+      "kl": 3.4504170417785645,
+      "cos": 0.10143942385911942,
+      "dlogp": 8.040329933166504,
+      "top1_clean": " children",
+      "top1_typo": "�"
+    },
+    "nibble": {
+      "match": 0,
+      "kl": 4.277063846588135,
+      "cos": 0.09341420233249664,
+      "dlogp": 7.284687042236328,
+      "top1_clean": " years",
+      "top1_typo": "est"
+    }
+  },
+  {
+    "category": "counting",
+    "clean": "A dozen equals",
+    "typo": "A dozne equals",
+    "bpe": {
+      "match": 0,
+      "kl": 0.4027250409126282,
+      "cos": 0.8306006193161011,
+      "dlogp": 2.15421199798584,
+      "top1_clean": " of",
+      "top1_typo": " a"
+    },
+    "nibble": {
+      "match": 0,
+      "kl": 0.7302615642547607,
+      "cos": 0.84125816822052,
+      "dlogp": 1.9109505414962769,
+      "top1_clean": " to",
+      "top1_typo": " the"
+    }
+  },
+  {
+    "category": "counting",
+    "clean": "Ten minus one is",
+    "typo": "Ten mnius one is",
+    "bpe": {
+      "match": 0,
+      "kl": 0.8746196627616882,
+      "cos": 0.6535924673080444,
+      "dlogp": -0.8124425411224365,
+      "top1_clean": " a",
+      "top1_typo": " the"
+    },
+    "nibble": {
+      "match": 0,
+      "kl": 0.6332070827484131,
+      "cos": 0.7615471482276917,
+      "dlogp": 0.0256350040435791,
+      "top1_clean": " the",
+      "top1_typo": " a"
+    }
+  },
+  {
+    "category": "counting",
+    "clean": "A pair means",
+    "typo": "A piar means",
+    "bpe": {
+      "match": 0,
+      "kl": 0.3889313042163849,
+      "cos": 0.7768006324768066,
+      "dlogp": 0.2686026096343994,
+      "top1_clean": " that",
+      "top1_typo": " of"
+    },
+    "nibble": {
+      "match": 1,
+      "kl": 0.10693735629320145,
+      "cos": 0.8999429941177368,
+      "dlogp": 0.396195650100708,
+      "top1_clean": " that",
+      "top1_typo": " that"
+    }
+  },
+  {
+    "category": "geography",
+    "clean": "The capital of France is",
+    "typo": "The capitla of France is",
+    "bpe": {
+      "match": 1,
+      "kl": 0.34385818243026733,
+      "cos": 0.8452608585357666,
+      "dlogp": -0.47745728492736816,
+      "top1_clean": " the",
+      "top1_typo": " the"
+    },
+    "nibble": {
+      "match": 0,
+      "kl": 0.08787102997303009,
+      "cos": 0.9538952708244324,
+      "dlogp": 0.39519572257995605,
+      "top1_clean": " the",
+      "top1_typo": " a"
+    }
+  },
+  {
+    "category": "geography",
+    "clean": "Mount Everest is the tallest",
+    "typo": "Mount Evrest is the tallest",
+    "bpe": {
+      "match": 1,
+      "kl": 0.10100661218166351,
+      "cos": 0.9617419838905334,
+      "dlogp": 0.16220951080322266,
+      "top1_clean": " city",
+      "top1_typo": " city"
+    },
+    "nibble": {
+      "match": 1,
+      "kl": 0.036285556852817535,
+      "cos": 0.983672559261322,
+      "dlogp": -0.04828977584838867,
+      "top1_clean": " of",
+      "top1_typo": " of"
+    }
+  },
+  {
+    "category": "geography",
+    "clean": "The Nile is a famous",
+    "typo": "The Nlie is a famous",
+    "bpe": {
+      "match": 0,
+      "kl": 0.386350154876709,
+      "cos": 0.88492351770401,
+      "dlogp": -0.09156441688537598,
+      "top1_clean": " example",
+      "top1_typo": " and"
+    },
+    "nibble": {
+      "match": 1,
+      "kl": 0.061724185943603516,
+      "cos": 0.9768391847610474,
+      "dlogp": -0.4236640930175781,
+      "top1_clean": " and",
+      "top1_typo": " and"
+    }
+  },
+  {
+    "category": "geography",
+    "clean": "Oceans are full of salt",
+    "typo": "Ocaens are full of salt",
+    "bpe": {
+      "match": 1,
+      "kl": 0.06390701234340668,
+      "cos": 0.9514956474304199,
+      "dlogp": 0.10189449787139893,
+      "top1_clean": ",",
+      "top1_typo": ","
+    },
+    "nibble": {
+      "match": 1,
+      "kl": 0.013550455681979656,
+      "cos": 0.9930816292762756,
+      "dlogp": 0.15183329582214355,
+      "top1_clean": ",",
+      "top1_typo": ","
+    }
+  },
+  {
+    "category": "geography",
+    "clean": "Deserts are very",
+    "typo": "Dserts are very",
+    "bpe": {
+      "match": 1,
+      "kl": 0.16063591837882996,
+      "cos": 0.9494789838790894,
+      "dlogp": 0.8576077222824097,
+      "top1_clean": " important",
+      "top1_typo": " important"
+    },
+    "nibble": {
+      "match": 1,
+      "kl": 0.05827483907341957,
+      "cos": 0.9651308059692383,
+      "dlogp": -0.29521608352661133,
+      "top1_clean": " important",
+      "top1_typo": " important"
+    }
+  },
+  {
+    "category": "idiom",
+    "clean": "Practice makes",
+    "typo": "Pracitce makes",
+    "bpe": {
+      "match": 0,
+      "kl": 0.22338557243347168,
+      "cos": 0.8811261653900146,
+      "dlogp": -0.1081472635269165,
+      "top1_clean": " it",
+      "top1_typo": " a"
+    },
+    "nibble": {
+      "match": 1,
+      "kl": 0.08654730021953583,
+      "cos": 0.9387160539627075,
+      "dlogp": 0.09811675548553467,
+      "top1_clean": " the",
+      "top1_typo": " the"
+    }
+  },
+  {
+    "category": "idiom",
+    "clean": "Knowledge is",
+    "typo": "Knowldge is",
+    "bpe": {
+      "match": 1,
+      "kl": 0.13190189003944397,
+      "cos": 0.9058588743209839,
+      "dlogp": -0.26326465606689453,
+      "top1_clean": " a",
+      "top1_typo": " a"
+    },
+    "nibble": {
+      "match": 0,
+      "kl": 0.1009448915719986,
+      "cos": 0.9423972368240356,
+      "dlogp": 0.019188404083251953,
+      "top1_clean": " the",
+      "top1_typo": " a"
+    }
+  },
+  {
+    "category": "idiom",
+    "clean": "Actions speak louder than",
+    "typo": "Actions speak luoder than",
+    "bpe": {
+      "match": 1,
+      "kl": 0.4465492069721222,
+      "cos": 0.7802163362503052,
+      "dlogp": -0.022047996520996094,
+      "top1_clean": " the",
+      "top1_typo": " the"
+    },
+    "nibble": {
+      "match": 1,
+      "kl": 0.2780667841434479,
+      "cos": 0.8257113099098206,
+      "dlogp": 0.20253252983093262,
+      "top1_clean": " the",
+      "top1_typo": " the"
+    }
+  },
+  {
+    "category": "idiom",
+    "clean": "Better late than",
+    "typo": "Better late thna",
+    "bpe": {
+      "match": 0,
+      "kl": 3.845946788787842,
+      "cos": 0.06616083532571793,
+      "dlogp": 4.505810260772705,
+      "top1_clean": " the",
+      "top1_typo": ","
+    },
+    "nibble": {
+      "match": 0,
+      "kl": 2.258136034011841,
+      "cos": 0.3129924535751343,
+      "dlogp": 3.1378180980682373,
+      "top1_clean": " the",
+      "top1_typo": ","
+    }
+  },
+  {
+    "category": "idiom",
+    "clean": "Every cloud has a silver",
+    "typo": "Every cloud has a silvr",
+    "bpe": {
+      "match": 0,
+      "kl": 2.299743175506592,
+      "cos": 0.28768986463546753,
+      "dlogp": 2.9017930030822754,
+      "top1_clean": "-",
+      "top1_typo": "."
+    },
+    "nibble": {
+      "match": 0,
+      "kl": 2.0542614459991455,
+      "cos": 0.30472666025161743,
+      "dlogp": 4.188497543334961,
+      "top1_clean": "-",
+      "top1_typo": "ices"
+    }
+  },
+  {
+    "category": "syntax",
+    "clean": "She was walking to the",
+    "typo": "She was walknig to the",
+    "bpe": {
+      "match": 1,
+      "kl": 0.044064976274967194,
+      "cos": 0.980311393737793,
+      "dlogp": -0.1416010856628418,
+      "top1_clean": " ground",
+      "top1_typo": " ground"
+    },
+    "nibble": {
+      "match": 0,
+      "kl": 0.050290368497371674,
+      "cos": 0.9754599332809448,
+      "dlogp": 0.5212359428405762,
+      "top1_clean": " ground",
+      "top1_typo": " end"
+    }
+  },
+  {
+    "category": "syntax",
+    "clean": "They have been working on",
+    "typo": "They have been wroking on",
+    "bpe": {
+      "match": 1,
+      "kl": 0.5835617780685425,
+      "cos": 0.7646029591560364,
+      "dlogp": -0.6765869855880737,
+      "top1_clean": " the",
+      "top1_typo": " the"
+    },
+    "nibble": {
+      "match": 1,
+      "kl": 0.29112887382507324,
+      "cos": 0.8500931262969971,
+      "dlogp": -0.32866138219833374,
+      "top1_clean": " the",
+      "top1_typo": " the"
+    }
+  },
+  {
+    "category": "syntax",
+    "clean": "He quickly ran towards",
+    "typo": "He quikcly ran towards",
+    "bpe": {
+      "match": 1,
+      "kl": 0.08743690699338913,
+      "cos": 0.9212964773178101,
+      "dlogp": 0.05193793773651123,
+      "top1_clean": " the",
+      "top1_typo": " the"
+    },
+    "nibble": {
+      "match": 1,
+      "kl": 0.1182669997215271,
+      "cos": 0.9116813540458679,
+      "dlogp": 0.012964010238647461,
+      "top1_clean": " the",
+      "top1_typo": " the"
+    }
+  },
+  {
+    "category": "syntax",
+    "clean": "The book was written by",
+    "typo": "The book was writen by",
+    "bpe": {
+      "match": 1,
+      "kl": 0.1007181853055954,
+      "cos": 0.9423006772994995,
+      "dlogp": -0.2531229257583618,
+      "top1_clean": " the",
+      "top1_typo": " the"
+    },
+    "nibble": {
+      "match": 1,
+      "kl": 0.036917392164468765,
+      "cos": 0.9782811999320984,
+      "dlogp": 0.13627302646636963,
+      "top1_clean": " the",
+      "top1_typo": " the"
+    }
+  },
+  {
+    "category": "syntax",
+    "clean": "It is important to",
+    "typo": "It is improtant to",
+    "bpe": {
+      "match": 0,
+      "kl": 0.6055896282196045,
+      "cos": 0.7647411823272705,
+      "dlogp": 1.4328763484954834,
+      "top1_clean": " understand",
+      "top1_typo": " be"
+    },
+    "nibble": {
+      "match": 0,
+      "kl": 0.576120138168335,
+      "cos": 0.828142523765564,
+      "dlogp": 3.1595826148986816,
+      "top1_clean": " note",
+      "top1_typo": " be"
+    }
+  },
+  {
+    "category": "time",
+    "clean": "The sun rises in the",
+    "typo": "The sun rsies in the",
+    "bpe": {
+      "match": 1,
+      "kl": 0.599799394607544,
+      "cos": 0.7698816061019897,
+      "dlogp": 1.2222881317138672,
+      "top1_clean": " sun",
+      "top1_typo": " sun"
+    },
+    "nibble": {
+      "match": 0,
+      "kl": 0.2759866714477539,
+      "cos": 0.9113578796386719,
+      "dlogp": 1.0393478870391846,
+      "top1_clean": " sun",
+      "top1_typo": " United"
+    }
+  },
+  {
+    "category": "time",
+    "clean": "Twelve o'clock at night is",
+    "typo": "Twelve o'clcok at night is",
+    "bpe": {
+      "match": 1,
+      "kl": 0.17143195867538452,
+      "cos": 0.9564965963363647,
+      "dlogp": -0.5490944385528564,
+      "top1_clean": " a",
+      "top1_typo": " a"
+    },
+    "nibble": {
+      "match": 1,
+      "kl": 0.06062566488981247,
+      "cos": 0.9562702178955078,
+      "dlogp": -0.031995534896850586,
+      "top1_clean": " a",
+      "top1_typo": " a"
+    }
+  },
+  {
+    "category": "time",
+    "clean": "Yesterday comes before",
+    "typo": "Yestreday comes before",
+    "bpe": {
+      "match": 1,
+      "kl": 0.22473734617233276,
+      "cos": 0.8906609416007996,
+      "dlogp": 0.010943412780761719,
+      "top1_clean": " the",
+      "top1_typo": " the"
+    },
+    "nibble": {
+      "match": 1,
+      "kl": 0.1692531555891037,
+      "cos": 0.9148738384246826,
+      "dlogp": -0.10607731342315674,
+      "top1_clean": " the",
+      "top1_typo": " the"
+    }
+  },
+  {
+    "category": "time",
+    "clean": "A year has twelve",
+    "typo": "A year has twelev",
+    "bpe": {
+      "match": 0,
+      "kl": 3.9528467655181885,
+      "cos": 0.11157799512147903,
+      "dlogp": 7.236263751983643,
+      "top1_clean": " years",
+      "top1_typo": "ated"
+    },
+    "nibble": {
+      "match": 0,
+      "kl": 4.259981155395508,
+      "cos": 0.14651864767074585,
+      "dlogp": 8.501072883605957,
+      "top1_clean": " years",
+      "top1_typo": "ation"
+    }
+  },
+  {
+    "category": "time",
+    "clean": "Winter comes after",
+    "typo": "Wintre comes after",
+    "bpe": {
+      "match": 1,
+      "kl": 0.07408282160758972,
+      "cos": 0.9474171996116638,
+      "dlogp": -0.008799552917480469,
+      "top1_clean": " the",
+      "top1_typo": " the"
+    },
+    "nibble": {
+      "match": 1,
+      "kl": 0.07489757239818573,
+      "cos": 0.9482520818710327,
+      "dlogp": -0.20735478401184082,
+      "top1_clean": " the",
+      "top1_typo": " the"
+    }
+  }
+]
